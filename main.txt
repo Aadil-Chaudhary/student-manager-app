@@ -1,0 +1,1 @@
+{"Hamid": 80, "Samad": 100, "Aadil ch": 100}
